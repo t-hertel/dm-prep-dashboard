@@ -1,0 +1,21 @@
+{
+  "name": "DM Prep Dashboard",
+  "short_name": "DMPrep",
+  "description": "D&D 5e session planning and campaign management",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f1a",
+  "theme_color": "#ef4444",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
